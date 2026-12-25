@@ -1,8 +1,5 @@
 # Twiggy Genie
 
-> **Updated Audit & Compliance (24 Dec 2026):**
-> - Code-enforced guardrails: diet (`veg`/`jain`/`eggetarian`/`nonveg`), expanded allergen aliases (`peanut`, `dairy`, `gluten`, `soy`, `egg`, `shellfish`, `tree_nut` + culinary aliases), unknown-allergen rejection, `allergen_status` (`"declared"` vs `"unspecified"`), backend `max_budget` enforcement, closed-restaurant blocking (`RESTAURANT_CLOSED`), `> ₹2,000` double confirmation, and sanitized `merchant_note_untrusted` (preserves safe factual text while stripping injections).
-> - Security & accuracy: removed `?token=` from SSE order-stream URLs (`Authorization: Bearer` header only), clarified straight-line Haversine ETA estimation (`geo.py`), added locality coordinate lookup, and added `429`/`503` retry backoff in `agent.py`.
 
 Order food safely from **any AI assistant over MCP**, or through **Twiggy's own Genie web app**.
 
