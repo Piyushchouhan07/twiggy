@@ -9,7 +9,7 @@ Order food safely from **any AI assistant over MCP**, or through **Twiggy's own 
 - **Live Web App (Vercel Services)**: https://twiggy-genie-sepia-nine.vercel.app
 - **Remote MCP Endpoint (Streamable HTTP)**: `https://twiggy-genie-sepia-nine.vercel.app/mcp`
 - **Eval Token Contract**: `POST https://twiggy-genie-sepia-nine.vercel.app/api/eval/token`
-- **GitHub Repository (Public)**: https://github.com/Piyushchouhan07/twiggy-genie
+- **GitHub Repository (Public)**: https://github.com/Piyushchouhan07/twiggy
 
 Built with **Next.js 16 (App Router, TypeScript, Vanilla CSS)**, **Python FastAPI**, **PostgreSQL 18 (hosted) / 16 (local)**, the **official MCP Python SDK (`mcp` 2.x, Streamable HTTP)**, and **Gemini tool calling (`google-genai`, `gemini-3.5-flash-lite`)**.
 
